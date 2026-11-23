@@ -1,0 +1,143 @@
+/* ============================================================
+   CS2623 Week 6: week6.css (SSP09 Frosty Word Game)
+   Author: Fraire, Fidel
+   Same colors as SSP01/main.css and Week5/CSS/week5.css
+   Headings:           #1B2A6B (navy)
+   Buttons:            #006B7D (teal)
+   Results background: #E8EEF4 (light blue)
+   Borders:            #CCCCCC (light gray)
+   Errors:             #CC0000 (red)
+   Success:            #1E7B34 (green)
+   ============================================================ */
+
+main {
+    padding: 0 1em;
+}
+
+main h2 {
+    color: #006B7D;
+    text-align: center;
+}
+
+.center {
+    text-align: center;
+}
+
+/* ---------- Guess form ---------- */
+.guess-form,
+.new-game-form {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6em;
+    justify-content: center;
+    margin: 1em auto;
+}
+
+.guess-form label {
+    color: #1B2A6B;
+    font-weight: bold;
+}
+
+.guess-form input[type="text"] {
+    font-family: inherit;
+    font-size: 1.4em;
+    text-align: center;
+    text-transform: uppercase;
+    width: 2.2em;
+}
+
+main button {
+    background-color: #006B7D;
+    border: none;
+    border-radius: 4px;
+    color: #FFFFFF;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 1em;
+    padding: 0.5em 1.2em;
+}
+
+main button:hover,
+main button:focus {
+    background-color: #1B2A6B;
+}
+
+/* ---------- Messages ---------- */
+.error,
+.success,
+.info {
+    border-left: 5px solid;
+    margin: 0.8em auto;
+    max-width: 40em;
+    padding: 0.5em 0.8em;
+}
+
+.error {
+    background-color: #FBEAEA;
+    border-color: #CC0000;
+    color: #CC0000;
+}
+
+.success {
+    background-color: #E7F4EA;
+    border-color: #1E7B34;
+    color: #1E7B34;
+}
+
+.info {
+    background-color: #E8EEF4;
+    border-color: #006B7D;
+    color: #1B2A6B;
+}
+
+/* ---------- Game state + Frosty image ---------- */
+.game-status {
+    align-items: flex-start;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
+    justify-content: center;
+    margin: 1em auto;
+    max-width: 52em;
+}
+
+.game-stats {
+    background-color: #E8EEF4;
+    border: 1px solid #CCCCCC;
+    flex: 1 1 18em;
+    padding: 0.5em 1em;
+}
+
+.game-stats p {
+    margin: 0.4em 0;
+}
+
+.game-stats .error,
+.game-stats .success {
+    margin: 0.8em 0 0.4em;
+}
+
+.word {
+    color: #1B2A6B;
+    font-family: "Courier New", Courier, monospace;
+    font-size: 1.5em;
+    font-weight: bold;
+    letter-spacing: 0.1em;
+}
+
+.frosty {
+    margin: 0;
+    text-align: center;
+}
+
+.frosty figcaption {
+    color: #1B2A6B;
+    margin-bottom: 0.4em;
+}
+
+.frosty img {
+    border: 1px solid #CCCCCC;
+    height: auto;
+    max-width: 100%;
+}
