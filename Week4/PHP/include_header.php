@@ -35,7 +35,7 @@ $logged_in_user = $_SESSION['user'] ?? null;
 </head>
 <body>
 <header>
-    <h1>CS2623 <?= htmlspecialchars($_SERVER['SERVER_NAME'] ?? 'Server-Side Programming', ENT_QUOTES, 'UTF-8') ?></h1>
+    <h1>CS2623 Server-Side Programming</h1>
     <?php if ($logged_in_user !== null): ?>
     <p class="user-bar">
         Logged in as <strong><?= htmlspecialchars((string)$logged_in_user, ENT_QUOTES, 'UTF-8') ?></strong>

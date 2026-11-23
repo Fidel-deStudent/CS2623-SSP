@@ -18,7 +18,7 @@ $page_title = isset($page_title) ? $page_title : 'CS2623 SSP05: Fraire';
 </head>
 <body>
 <header>
-    <h1>CS2623 <?php echo htmlspecialchars(isset($_SERVER['SERVER_NAME']) ? $_SERVER['SERVER_NAME'] : 'Server-Side Programming', ENT_QUOTES, 'UTF-8'); ?></h1>
+    <h1>CS2623 Server-Side Programming</h1>
 </header>
 
 <!-- Top navigation: same 12 buttons as the home page (SSP01) -->
