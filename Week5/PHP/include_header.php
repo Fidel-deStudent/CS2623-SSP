@@ -16,6 +16,7 @@ $exercise_links = $hub === 'SSP08'
     ]
     : [
         '../SSP09_17_1/index.php' => 'Exercise 17-1: Strings, Numbers & Dates',
+        '../../../Week6/SSP09/SSP09.php' => 'Week 6: Frosty Word Game',
     ];
 ?>
 <!DOCTYPE html>
