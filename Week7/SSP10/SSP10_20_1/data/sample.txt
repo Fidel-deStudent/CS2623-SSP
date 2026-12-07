@@ -1,0 +1,7 @@
+CS2623 SSP10 Exercise 20-01 sample data file.
+
+This text was read with fopen() and fread() inside a try block.
+The finally block closed the file handle with fclose(), whether or not
+an exception was thrown.
+
+Characters like <b>, & and " are printed as text by htmlspecialchars().
