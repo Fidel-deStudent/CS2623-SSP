@@ -152,7 +152,7 @@ $last_modified = $modified->format("F j, Y, g:i a");
     <a href="../../Week4/SSP07/index.html">SSP07</a>
     <a href="../../Week5/SSP08/index.html">SSP08</a>
     <a href="../../Week5/SSP09/index.html">SSP09</a>
-    <a href="../../SSP10/SSP10.php">SSP10</a>
+    <a href="../../Week7/SSP10/index.html">SSP10</a>
     <a href="../../SSP11/SSP11.php">SSP11</a>
     <a href="../../SSP12/SSP12.php">SSP12</a>
 </nav>

@@ -10,5 +10,6 @@
         <li><a href="../Week4/SSP07/index.html">SSP07</a></li>
         <li><a href="../Week5/SSP08/index.html">SSP08</a></li>
         <li><a href="../Week5/SSP09/index.html">SSP09</a></li>
+        <li><a href="../Week7/SSP10/index.html">SSP10</a></li>
     </ul>
 </nav>
