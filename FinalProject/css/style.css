@@ -1,0 +1,53 @@
+/* style.css - CS2623 Final Project (Task Tracker) - Author: Fraire, Fidel */
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #1f2633;
+    background: #f4f6fa;
+}
+
+a { color: #2f5bd3; }
+
+.wrap { max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+main.wrap { padding-top: 24px; padding-bottom: 40px; }
+
+/* Header / footer */
+.site-header { background: #1c2a4a; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; min-height: 56px; }
+.brand { color: #fff; font-weight: bold; font-size: 1.2rem; text-decoration: none; }
+.site-nav a { color: #dfe6f5; text-decoration: none; margin-left: 16px; }
+.site-nav a:hover { color: #fff; }
+.site-footer { text-align: center; color: #6b7385; font-size: .85rem; padding: 16px 0; }
+
+/* Cards and forms */
+.card { background: #fff; border: 1px solid #dde2eb; border-radius: 8px; padding: 20px; max-width: 600px; }
+.auth-card { max-width: 400px; margin: 0 auto; }
+.field { display: flex; flex-direction: column; margin-bottom: 14px; }
+.field label { font-weight: bold; margin-bottom: 4px; }
+.field input, .field select, .field textarea { font: inherit; padding: 8px; border: 1px solid #c8cfdc; border-radius: 6px; }
+.error { color: #c62f3b; font-size: .9rem; }
+.alert { background: #fdecee; color: #8c1d27; border: 1px solid #f5c2c7; padding: 10px 14px; border-radius: 6px; }
+
+.btn { font: inherit; padding: 8px 16px; border: 0; border-radius: 6px; background: #2f5bd3; color: #fff; cursor: pointer; margin-right: 8px; }
+.btn-danger { background: #c62f3b; }
+
+/* Dashboard */
+.filters { display: flex; flex-wrap: wrap; gap: 12px; align-items: flex-end; margin-bottom: 12px; }
+.filters .field { margin-bottom: 0; }
+
+.task-table { width: 100%; border-collapse: collapse; background: #fff; }
+.task-table th, .task-table td { padding: 10px; border-bottom: 1px solid #dde2eb; text-align: left; }
+.task-table th { background: #eef1f6; }
+.task-table td a { margin-right: 10px; }
+
+/* Overdue tasks */
+.task-table tr.overdue td { background: #fdecee; color: #8c1d27; }
+
+/* Priority badges (class from match in priority_class()) */
+.badge { font-size: .75rem; font-weight: bold; padding: 2px 8px; border-radius: 10px; }
+.badge-high   { background: #fde2e4; color: #a3202c; }
+.badge-medium { background: #fff6e0; color: #8a5a00; }
+.badge-low    { background: #e4f0fb; color: #22578a; }
