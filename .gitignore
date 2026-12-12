@@ -4,3 +4,6 @@ Week5/SSP08/SSP08_16_1/data/log.txt
 
 # Apollo MySQL credentials: FTP upload only, never commit
 Week7/SSP10/SSP10_20_1/db_config_apollo.php
+
+# Final Project Apollo MySQL credentials: FTP upload only, never commit
+FinalProject/config_apollo.php
